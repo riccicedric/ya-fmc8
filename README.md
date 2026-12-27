@@ -1,6 +1,10 @@
 ![YA-FMC/8 banner with a technical drawing of the computer](assets/ya-fmc8-banner.png)
 
-YA-FMC/8 is a fictional 8-bit home computer with built-in BASIC, a cartridge slot, and virtual floppy and cassette drives.
+YA-FMC/8 is a fictional 8-bit home computer inspired by the machines of the late 1980s and early 1990s. It boots straight into built-in BASIC with an empty cartridge slot. Type a program at the prompt, load a game from virtual floppy or cassette, or insert the FMC/OS cartridge to boot into a graphical desktop.
+
+The machine has 256 KiB of RAM, hardware sprites, a 4,096-color palette, and eight voices of FM sound. Its virtual storage recreates 3-inch floppies, compact cassettes, and ROM cartridges, with the capacities and access times of each medium.
+
+**The YA-FMC/8 application is free to download and use. Its source code is private.** The catalog below includes the published BASIC listing for Yalander and Lua project for Yarkanoid.
 
 [Explore the computer](https://yafmc8.riccicedricdesign.com/) · [Browse the software catalog](https://yafmc8.riccicedricdesign.com/catalog/) · [Read the manual](https://yafmc8.riccicedricdesign.com/docs/getting-started/)
 
