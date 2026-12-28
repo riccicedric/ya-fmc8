@@ -2,7 +2,7 @@
 
 **Yet Another 8Bit Fantasy Micro Computer**
 
-![YA-FMC/8 banner with a technical drawing of the computer](assets/ya-fmc8-banner.png)
+![YA-FMC/8 banner with a technical drawing of the computer](assets/ya-fmc8-banner-rev3.png)
 
 YA-FMC/8 is an 8-bit fantasy computer for 64-bit Windows, imagined as another high-end home computer that might have appeared around 1990.
 
