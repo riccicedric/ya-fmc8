@@ -8,7 +8,7 @@ YA-FMC/8 is an 8-bit fantasy computer for 64-bit Windows, imagined as another hi
 
 [Download YA-FMC/8 for 64-bit Windows](https://github.com/riccicedric/ya-fmc8/releases/latest). Extract the ZIP and open `ya-fmc8.exe`. With the cartridge slot empty, the machine starts at the built-in BASIC prompt, where you can load software or write and save a program of your own. Press **F12** to open the machine settings and insert media.
 
-Direct download: [YA-FMC8-0.1.0-windows-x64.zip](https://github.com/riccicedric/ya-fmc8/releases/download/ya-fmc8-v0.1.0/YA-FMC8-0.1.0-windows-x64.zip)
+Direct download: [YA-FMC8-0.2.0-windows-x64.zip](https://github.com/riccicedric/ya-fmc8/releases/download/ya-fmc8-v0.2.0/YA-FMC8-0.2.0-windows-x64.zip)
 
 Browse the [software catalog](https://yafmc8.riccicedricdesign.com/catalog/) for games and applications on virtual floppy disk, cassette and ROM cartridge. Each entry explains which drive or slot to use and how to start the software.
 
